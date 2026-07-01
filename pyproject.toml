@@ -1,0 +1,19 @@
+[build-system]
+requires = ["flit_core>=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+authors = [{name = "Priya Kulkarni"}]
+name = "acoustica"
+dynamic = ["version"]
+description = "Sound levels, A-weighting, level summation and Sabine reverberation time."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Unlicense"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+]
+
+[tool.flit.module]
+name = "acoustica"
